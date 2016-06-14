@@ -11,7 +11,7 @@ git branch -m branch-name
 ## 2. ローカルのソースを変更したとき
 
 ```
-git add [files]
+git add [modified files]
 git commit -m "commit message"
 ```
 
