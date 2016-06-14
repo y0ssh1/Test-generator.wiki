@@ -18,7 +18,7 @@ git commit -m "commit message"
 ## 3. 機能の開発が終わったとき
 
 ```
-git push origin [branch-name]
+git push origin branch-name
 ```
 
 GitHubのページでPRを作る。
