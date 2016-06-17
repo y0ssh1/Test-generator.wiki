@@ -5,7 +5,7 @@
 ```
 git checkout master
 git pull
-git branch -m branch-name
+git checkout -b branch-name
 ```
 
 ## 2. ローカルのソースを変更したとき
